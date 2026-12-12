@@ -1,0 +1,350 @@
+{
+ "sci_00": {
+  "register": "научный",
+  "origin": "человек",
+  "url": "https://cyberleninka.ru/article/n/geoekologicheskaya-otsenka-sostoyaniya-tsentralizovannogo-hozyaystvenno-pitievogo-vodosnabzheniya-malyh-gorodov-voronezhskoy",
+  "note": ""
+ },
+ "sci_01": {
+  "register": "научный",
+  "origin": "человек",
+  "url": "https://cyberleninka.ru/article/n/aktualnaya-ekologicheskaya-situatsiya-v-malyh-gorodah-yaroslavskoy-oblasti-na-primere-gorodov-danilova-i-poshehonya",
+  "note": ""
+ },
+ "sci_02": {
+  "register": "научный",
+  "origin": "человек",
+  "url": "https://cyberleninka.ru/article/n/vodosnabzhenie-malyh-naselennyh-punktov-severnyh-rayonov-krasnoyarskogo-kraya",
+  "note": ""
+ },
+ "sci_03": {
+  "register": "научный",
+  "origin": "человек",
+  "url": "https://cyberleninka.ru/article/n/ekologicheskoe-sostoyanie-malyh-gorodov-zapadnoy-sibiri-vo-vtoroe-polovine-xix-nachale-xx-vv",
+  "note": ""
+ },
+ "sci_04": {
+  "register": "научный",
+  "origin": "человек",
+  "url": "https://cyberleninka.ru/article/n/k-voprosu-otsenki-kachestva-pitievoy-vody-sistem-tsentralizovannogo-vodosnabzheniya-v-sovremennyh-usloviyah",
+  "note": ""
+ },
+ "sci_06": {
+  "register": "научный",
+  "origin": "человек",
+  "url": "https://cyberleninka.ru/article/n/tehnologiya-i-blochno-modulnaya-ustanovka-podgotovki-podzemnyh-vod-dlya-vodosnabzheniya-avtonomnyh-obektov-zhkh",
+  "note": ""
+ },
+ "sci_08": {
+  "register": "научный",
+  "origin": "человек",
+  "url": "https://cyberleninka.ru/article/n/analiz-kachestva-pitievoy-vody-vodorazvodyaschey-seti-v-nekotoryh-munitsipalnyh-obrazovaniyah-ryazanskoy-oblasti",
+  "note": ""
+ },
+ "sci_10": {
+  "register": "научный",
+  "origin": "человек",
+  "url": "https://cyberleninka.ru/article/n/vliyanie-mikroplastika-na-strukturu-i-aktivnost-pochvennyh-mikroorganizmov",
+  "note": ""
+ },
+ "off_00": {
+  "register": "официально-деловой",
+  "origin": "человек",
+  "url": "http://publication.pravo.gov.ru/document/0001202612110023",
+  "note": ""
+ },
+ "off_01": {
+  "register": "официально-деловой",
+  "origin": "человек",
+  "url": "http://publication.pravo.gov.ru/document/0001202612110033",
+  "note": ""
+ },
+ "off_02": {
+  "register": "официально-деловой",
+  "origin": "человек",
+  "url": "https://sudact.ru/regular/doc/pPwb06CphQN1/",
+  "note": ""
+ },
+ "off_03": {
+  "register": "официально-деловой",
+  "origin": "человек",
+  "url": "https://sudact.ru/regular/doc/Zm7ks49OwPlY/",
+  "note": ""
+ },
+ "off_04": {
+  "register": "официально-деловой",
+  "origin": "человек",
+  "url": "https://sudact.ru/regular/doc/2Rn1PvyNmhoa/",
+  "note": ""
+ },
+ "off_05": {
+  "register": "официально-деловой",
+  "origin": "человек",
+  "url": "https://sudact.ru/arbitral/doc/nUtJZ1a9XWJK/",
+  "note": ""
+ },
+ "off_06": {
+  "register": "официально-деловой",
+  "origin": "человек",
+  "url": "https://sudact.ru/regular/doc/wT2JfnXJue5r/",
+  "note": ""
+ },
+ "pub_00": {
+  "register": "публицистический",
+  "origin": "человек",
+  "url": "https://www.rbc.ru/opinions/business/30/12/2022/63a84b699a7947fc7f1aaf62",
+  "note": ""
+ },
+ "pub_01": {
+  "register": "публицистический",
+  "origin": "человек",
+  "url": "https://www.rbc.ru/opinions/business/30/12/2022/63a847169a7947f9e89444a1",
+  "note": ""
+ },
+ "pub_02": {
+  "register": "публицистический",
+  "origin": "человек",
+  "url": "https://www.rbc.ru/opinions/technology_and_media/25/06/2025/685a5ccd9a79472cf10c5f97",
+  "note": ""
+ },
+ "pub_03": {
+  "register": "публицистический",
+  "origin": "человек",
+  "url": "https://www.rbc.ru/opinions/technology_and_media/24/11/2023/65604d489a79479c739f0372",
+  "note": ""
+ },
+ "pub_04": {
+  "register": "публицистический",
+  "origin": "человек",
+  "url": "https://habr.com/ru/hubs/infosecurity/articles/",
+  "note": ""
+ },
+ "pub_05": {
+  "register": "публицистический",
+  "origin": "человек",
+  "url": "https://habr.com/ru/hubs/infosecurity/articles/page1/",
+  "note": ""
+ },
+ "pub_06": {
+  "register": "публицистический",
+  "origin": "человек",
+  "url": "https://habr.com/ru/articles/1119168/",
+  "note": ""
+ },
+ "pub_07": {
+  "register": "публицистический",
+  "origin": "человек",
+  "url": "https://habr.com/ru/flows/information_security/articles/rated0/page1/",
+  "note": ""
+ },
+ "pub_08": {
+  "register": "публицистический",
+  "origin": "человек",
+  "url": "https://habr.com/ru/articles/",
+  "note": ""
+ },
+ "fic_00": {
+  "register": "художественный",
+  "origin": "человек",
+  "url": "https://rvb.ru/tolstoy/01text/vol_4/0030_1-01.htm",
+  "note": ""
+ },
+ "fic_01": {
+  "register": "художественный",
+  "origin": "человек",
+  "url": "https://rvb.ru/tolstoy/01text/vol_4/0030_1-03.htm",
+  "note": ""
+ },
+ "fic_02": {
+  "register": "художественный",
+  "origin": "человек",
+  "url": "https://rvb.ru/tolstoy/01text/vol_4/0030_1-05.htm",
+  "note": ""
+ },
+ "fic_03": {
+  "register": "художественный",
+  "origin": "человек",
+  "url": "https://ilibrary.ru/text/1565/p.1/index.html",
+  "note": ""
+ },
+ "fic_04": {
+  "register": "художественный",
+  "origin": "человек",
+  "url": "https://ilibrary.ru/text/40/p.1/index.html",
+  "note": ""
+ },
+ "conv_00": {
+  "register": "разговорный",
+  "origin": "человек",
+  "url": "https://t.me/s/addmeto",
+  "note": ""
+ },
+ "conv_01": {
+  "register": "разговорный",
+  "origin": "человек",
+  "url": "https://t.me/s/seeallochnaya",
+  "note": ""
+ },
+ "conv_02": {
+  "register": "разговорный",
+  "origin": "человек",
+  "url": "https://t.me/s/nplusone",
+  "note": ""
+ },
+ "conv_03": {
+  "register": "разговорный",
+  "origin": "человек",
+  "url": "https://t.me/s/techsparks",
+  "note": ""
+ },
+ "ai_conv_1": {
+  "register": "разговорный",
+  "origin": "модель",
+  "url": "",
+  "note": "Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)"
+ },
+ "ai_conv_2": {
+  "register": "разговорный",
+  "origin": "модель",
+  "url": "",
+  "note": "Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)"
+ },
+ "ai_conv_3": {
+  "register": "разговорный",
+  "origin": "модель",
+  "url": "",
+  "note": "Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)"
+ },
+ "ai_conv_4": {
+  "register": "разговорный",
+  "origin": "модель",
+  "url": "",
+  "note": "Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)"
+ },
+ "ai_conv_5": {
+  "register": "разговорный",
+  "origin": "модель",
+  "url": "",
+  "note": "Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)"
+ },
+ "ai_fic_1": {
+  "register": "художественный",
+  "origin": "модель",
+  "url": "",
+  "note": "Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)"
+ },
+ "ai_fic_2": {
+  "register": "художественный",
+  "origin": "модель",
+  "url": "",
+  "note": "Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)"
+ },
+ "ai_fic_3": {
+  "register": "художественный",
+  "origin": "модель",
+  "url": "",
+  "note": "Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)"
+ },
+ "ai_fic_4": {
+  "register": "художественный",
+  "origin": "модель",
+  "url": "",
+  "note": "Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)"
+ },
+ "ai_fic_5": {
+  "register": "художественный",
+  "origin": "модель",
+  "url": "",
+  "note": "Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)"
+ },
+ "ai_off_1": {
+  "register": "официально-деловой",
+  "origin": "модель",
+  "url": "",
+  "note": "Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)"
+ },
+ "ai_off_2": {
+  "register": "официально-деловой",
+  "origin": "модель",
+  "url": "",
+  "note": "Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)"
+ },
+ "ai_off_3": {
+  "register": "официально-деловой",
+  "origin": "модель",
+  "url": "",
+  "note": "Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)"
+ },
+ "ai_off_4": {
+  "register": "официально-деловой",
+  "origin": "модель",
+  "url": "",
+  "note": "Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)"
+ },
+ "ai_off_5": {
+  "register": "официально-деловой",
+  "origin": "модель",
+  "url": "",
+  "note": "Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)"
+ },
+ "ai_pub_1": {
+  "register": "публицистический",
+  "origin": "модель",
+  "url": "",
+  "note": "Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)"
+ },
+ "ai_pub_2": {
+  "register": "публицистический",
+  "origin": "модель",
+  "url": "",
+  "note": "Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)"
+ },
+ "ai_pub_3": {
+  "register": "публицистический",
+  "origin": "модель",
+  "url": "",
+  "note": "Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)"
+ },
+ "ai_pub_4": {
+  "register": "публицистический",
+  "origin": "модель",
+  "url": "",
+  "note": "Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)"
+ },
+ "ai_pub_5": {
+  "register": "публицистический",
+  "origin": "модель",
+  "url": "",
+  "note": "Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)"
+ },
+ "ai_sci_1": {
+  "register": "научный",
+  "origin": "модель",
+  "url": "",
+  "note": "Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)"
+ },
+ "ai_sci_2": {
+  "register": "научный",
+  "origin": "модель",
+  "url": "",
+  "note": "Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)"
+ },
+ "ai_sci_3": {
+  "register": "научный",
+  "origin": "модель",
+  "url": "",
+  "note": "Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)"
+ },
+ "ai_sci_4": {
+  "register": "научный",
+  "origin": "модель",
+  "url": "",
+  "note": "Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)"
+ },
+ "ai_sci_5": {
+  "register": "научный",
+  "origin": "модель",
+  "url": "",
+  "note": "Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)"
+ }
+}

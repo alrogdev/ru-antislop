@@ -62,7 +62,8 @@ def load_markers(skill_path=SKILL):
 
 
 def count_bullets(t):
-    return len(re.findall(r"(?m)^\s*[—–-]\s", t))
+    """Маркированные пункты списка («— пункт») — разметка, а не ритмическое тире."""
+    return len(re.findall(r"(?m)^\s*[—–]\s", t))
 
 
 def measure(text, table):
@@ -76,7 +77,7 @@ def measure(text, table):
         if hits:
             det[cat] = hits
             total += len(hits)
-    dashes = len(re.findall(r"\s—\s", text)) - count_bullets(text)
+    dashes = max(0, len(re.findall(r"\s—\s", text)) - count_bullets(text))
     median = st.median(words) if words else 0
     modal = round(100 * sum(1 for w in words if abs(w - median) <= 3) / len(words)) if words else 0
     return {
