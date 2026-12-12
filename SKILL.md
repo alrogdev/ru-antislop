@@ -2,7 +2,7 @@
 name: ru-antislop
 description: "Русский анти-нейрослоп: убрать машинный стиль из текста."
 version: 1.4.0
-author: Hermes Agent
+author: alrogdev
 license: MIT
 platforms: [linux, macos, windows]
 metadata:
