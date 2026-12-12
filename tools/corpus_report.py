@@ -31,7 +31,8 @@ for tid, m in META.items():
     lex = LEX.get(tid, {})
     mo = MORPH.get(tid, {})
     rows.append({
-        "id": tid, "register": m["register"], "origin": m["origin"], "url": m.get("url", ""),
+        "id": tid, "register": m["register"], "origin": m["origin"], "model": m.get("model", "") or "человек",
+        "url": m.get("url", ""),
         "note": m.get("note", ""), "chars": lex.get("chars"), "sentences": lex.get("sentences"),
         "words": mo.get("words"), "markers": lex.get("markers"),
         "markers_1000": lex.get("markers_1000"), "synonym_cliches": lex.get("synonym_cliches"),
@@ -46,7 +47,7 @@ for tid, m in META.items():
 rows.sort(key=lambda r: (ORDER.index(r["register"]), r["origin"], r["id"]))
 
 with open(os.path.join(C, "sources.csv"), "w", newline="") as f:
-    w = csv.DictWriter(f, fieldnames=["id", "register", "origin", "url", "note", "chars", "words"])
+    w = csv.DictWriter(f, fieldnames=["id", "register", "origin", "model", "url", "note", "chars", "words"])
     w.writeheader()
     for r in rows:
         w.writerow({k: r[k] for k in w.fieldnames})
@@ -60,14 +61,14 @@ def by(origin, reg):
     return [r for r in rows if r["origin"] == origin and r["register"] == reg]
 
 
-t1 = ["| Регистр | класс | n | знаков | маркеров /1000 | sd длины фраз | длинных, % | коротких, % | тире /1000 |",
+t1 = ["| Регистр | кто | n | знаков | маркеров /1000 | sd длины фраз | длинных, % | коротких, % | тире /1000 |",
       "|---|---|---|---|---|---|---|---|---|"]
 for reg in ORDER:
     for origin in ("человек", "модель"):
         items = by(origin, reg)
         if not items:
             continue
-        t1.append(f"| {reg} | {origin} | {len(items)} | {sum(i['chars'] for i in items):,} | "
+        t1.append(f"| {reg} | {items[0]['model']} | {len(items)} | {sum(i['chars'] for i in items):,} | "
                   f"{fmt(med([i['markers_1000'] for i in items]))} | "
                   f"{fmt(med([i['len_sd'] for i in items]))} | "
                   f"{fmt(med([i['long_share'] for i in items]), 0)} | "
@@ -119,6 +120,19 @@ t4 = ["| Правило | поймано машинных | ложных на ч
       rule("sd < 12 и длинных < 20%", lambda r: (r["len_sd"] or 0) < 12 and (r["long_share"] or 0) < 20),
       rule("тире больше 2,5 на 1000", lambda r: (r["dashes_1000"] or 0) > 2.5),
       rule("маркеров больше 1 на 1000", lambda r: (r["markers_1000"] or 0) > 1)]
+
+by_model = {}
+for r in rows:
+    if r["origin"] == "модель":
+        by_model.setdefault(r["model"], []).append(r)
+t5 = ["| Генератор | n | sd длины фраз, медиана [мин–макс] | длинных, % | тире /1000 | маркеров /1000 |",
+      "|---|---|---|---|---|---|"]
+for _model, _items in sorted(by_model.items(), key=lambda x: -len(x[1])):
+    _sd = [i["len_sd"] for i in _items]
+    t5.append(f"| {_model} | {len(_items)} | {st.median(_sd):.1f} [{min(_sd):.1f}–{max(_sd):.1f}] | "
+              f"{st.median([i['long_share'] for i in _items]):.0f} | "
+              f"{st.median([i['dashes_1000'] for i in _items]):.1f} | "
+              f"{st.median([i['markers_1000'] for i in _items]):.1f} |")
 
 sd_h = [r["len_sd"] for r in human]
 sd_a = [r["len_sd"] for r in model]
@@ -178,6 +192,10 @@ text = f"""# Замеры: {len(rows)} текстов, пять регистро
 ## Таблица 4. Что даёт порог
 
 {chr(10).join(t4)}
+
+## Таблица 5. По генераторам
+
+{chr(10).join(t5)}
 
 ## Что видно
 

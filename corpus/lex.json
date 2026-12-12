@@ -79,6 +79,102 @@
   "len_sd": 5.8,
   "uncertainty_words": 0
  },
+ "ai_ds_conv_1": {
+  "chars": 1099,
+  "sentences": 20,
+  "markers": 0,
+  "markers_1000": 0.0,
+  "by_category": {},
+  "synonym_cliches": 0,
+  "absolutes": 0,
+  "particles_1000": 3.6,
+  "dashes_1000": 4.5,
+  "modal_share": 55,
+  "short_share": 25,
+  "long_share": 0,
+  "len_sd": 4.0,
+  "uncertainty_words": 0
+ },
+ "ai_ds_conv_2": {
+  "chars": 1141,
+  "sentences": 17,
+  "markers": 0,
+  "markers_1000": 0.0,
+  "by_category": {},
+  "synonym_cliches": 0,
+  "absolutes": 3,
+  "particles_1000": 1.8,
+  "dashes_1000": 4.4,
+  "modal_share": 47,
+  "short_share": 12,
+  "long_share": 0,
+  "len_sd": 4.5,
+  "uncertainty_words": 0
+ },
+ "ai_ds_pub_1": {
+  "chars": 1642,
+  "sentences": 23,
+  "markers": 0,
+  "markers_1000": 0.0,
+  "by_category": {},
+  "synonym_cliches": 0,
+  "absolutes": 0,
+  "particles_1000": 0.6,
+  "dashes_1000": 3.0,
+  "modal_share": 48,
+  "short_share": 35,
+  "long_share": 0,
+  "len_sd": 5.7,
+  "uncertainty_words": 0
+ },
+ "ai_ds_pub_2": {
+  "chars": 1630,
+  "sentences": 21,
+  "markers": 0,
+  "markers_1000": 0.0,
+  "by_category": {},
+  "synonym_cliches": 0,
+  "absolutes": 3,
+  "particles_1000": 1.2,
+  "dashes_1000": 3.7,
+  "modal_share": 43,
+  "short_share": 19,
+  "long_share": 5,
+  "len_sd": 6.2,
+  "uncertainty_words": 0
+ },
+ "ai_ds_sci_1": {
+  "chars": 2323,
+  "sentences": 12,
+  "markers": 0,
+  "markers_1000": 0.0,
+  "by_category": {},
+  "synonym_cliches": 1,
+  "absolutes": 1,
+  "particles_1000": 0.0,
+  "dashes_1000": 0.4,
+  "modal_share": 33,
+  "short_share": 0,
+  "long_share": 33,
+  "len_sd": 6.0,
+  "uncertainty_words": 0
+ },
+ "ai_ds_sci_2": {
+  "chars": 2280,
+  "sentences": 13,
+  "markers": 0,
+  "markers_1000": 0.0,
+  "by_category": {},
+  "synonym_cliches": 0,
+  "absolutes": 0,
+  "particles_1000": 0.0,
+  "dashes_1000": 0.9,
+  "modal_share": 69,
+  "short_share": 0,
+  "long_share": 8,
+  "len_sd": 5.1,
+  "uncertainty_words": 1
+ },
  "ai_fic_1": {
   "chars": 1245,
   "sentences": 29,
@@ -157,6 +253,198 @@
   "short_share": 49,
   "long_share": 3,
   "len_sd": 4.2,
+  "uncertainty_words": 0
+ },
+ "ai_gem_conv_1": {
+  "chars": 1249,
+  "sentences": 17,
+  "markers": 0,
+  "markers_1000": 0.0,
+  "by_category": {},
+  "synonym_cliches": 0,
+  "absolutes": 0,
+  "particles_1000": 0.8,
+  "dashes_1000": 4.8,
+  "modal_share": 53,
+  "short_share": 12,
+  "long_share": 0,
+  "len_sd": 4.6,
+  "uncertainty_words": 0
+ },
+ "ai_gem_conv_2": {
+  "chars": 1194,
+  "sentences": 17,
+  "markers": 0,
+  "markers_1000": 0.0,
+  "by_category": {},
+  "synonym_cliches": 0,
+  "absolutes": 0,
+  "particles_1000": 0.0,
+  "dashes_1000": 1.7,
+  "modal_share": 53,
+  "short_share": 12,
+  "long_share": 0,
+  "len_sd": 4.8,
+  "uncertainty_words": 0
+ },
+ "ai_gem_pub_1": {
+  "chars": 1742,
+  "sentences": 19,
+  "markers": 0,
+  "markers_1000": 0.0,
+  "by_category": {},
+  "synonym_cliches": 0,
+  "absolutes": 1,
+  "particles_1000": 0.6,
+  "dashes_1000": 2.3,
+  "modal_share": 42,
+  "short_share": 16,
+  "long_share": 11,
+  "len_sd": 7.2,
+  "uncertainty_words": 0
+ },
+ "ai_gem_pub_2": {
+  "chars": 1643,
+  "sentences": 17,
+  "markers": 0,
+  "markers_1000": 0.0,
+  "by_category": {},
+  "synonym_cliches": 0,
+  "absolutes": 1,
+  "particles_1000": 0.6,
+  "dashes_1000": 3.0,
+  "modal_share": 41,
+  "short_share": 0,
+  "long_share": 0,
+  "len_sd": 5.2,
+  "uncertainty_words": 0
+ },
+ "ai_gem_sci_1": {
+  "chars": 1946,
+  "sentences": 10,
+  "markers": 0,
+  "markers_1000": 0.0,
+  "by_category": {},
+  "synonym_cliches": 0,
+  "absolutes": 0,
+  "particles_1000": 0.0,
+  "dashes_1000": 0.0,
+  "modal_share": 70,
+  "short_share": 0,
+  "long_share": 20,
+  "len_sd": 5.0,
+  "uncertainty_words": 0
+ },
+ "ai_gem_sci_2": {
+  "chars": 1896,
+  "sentences": 9,
+  "markers": 0,
+  "markers_1000": 0.0,
+  "by_category": {},
+  "synonym_cliches": 0,
+  "absolutes": 0,
+  "particles_1000": 0.0,
+  "dashes_1000": 0.0,
+  "modal_share": 56,
+  "short_share": 0,
+  "long_share": 33,
+  "len_sd": 4.7,
+  "uncertainty_words": 1
+ },
+ "ai_glm_conv_1": {
+  "chars": 1345,
+  "sentences": 18,
+  "markers": 0,
+  "markers_1000": 0.0,
+  "by_category": {},
+  "synonym_cliches": 0,
+  "absolutes": 0,
+  "particles_1000": 1.5,
+  "dashes_1000": 1.5,
+  "modal_share": 50,
+  "short_share": 6,
+  "long_share": 0,
+  "len_sd": 4.1,
+  "uncertainty_words": 0
+ },
+ "ai_glm_conv_2": {
+  "chars": 1384,
+  "sentences": 17,
+  "markers": 0,
+  "markers_1000": 0.0,
+  "by_category": {},
+  "synonym_cliches": 0,
+  "absolutes": 0,
+  "particles_1000": 0.7,
+  "dashes_1000": 3.6,
+  "modal_share": 59,
+  "short_share": 12,
+  "long_share": 6,
+  "len_sd": 5.9,
+  "uncertainty_words": 0
+ },
+ "ai_glm_pub_1": {
+  "chars": 1872,
+  "sentences": 16,
+  "markers": 0,
+  "markers_1000": 0.0,
+  "by_category": {},
+  "synonym_cliches": 0,
+  "absolutes": 0,
+  "particles_1000": 0.5,
+  "dashes_1000": 3.2,
+  "modal_share": 31,
+  "short_share": 6,
+  "long_share": 19,
+  "len_sd": 7.6,
+  "uncertainty_words": 0
+ },
+ "ai_glm_pub_2": {
+  "chars": 1852,
+  "sentences": 20,
+  "markers": 0,
+  "markers_1000": 0.0,
+  "by_category": {},
+  "synonym_cliches": 0,
+  "absolutes": 1,
+  "particles_1000": 1.1,
+  "dashes_1000": 3.2,
+  "modal_share": 35,
+  "short_share": 20,
+  "long_share": 5,
+  "len_sd": 6.5,
+  "uncertainty_words": 0
+ },
+ "ai_glm_sci_1": {
+  "chars": 1979,
+  "sentences": 10,
+  "markers": 0,
+  "markers_1000": 0.0,
+  "by_category": {},
+  "synonym_cliches": 0,
+  "absolutes": 0,
+  "particles_1000": 0.0,
+  "dashes_1000": 0.5,
+  "modal_share": 50,
+  "short_share": 0,
+  "long_share": 40,
+  "len_sd": 4.9,
+  "uncertainty_words": 0
+ },
+ "ai_glm_sci_2": {
+  "chars": 2001,
+  "sentences": 10,
+  "markers": 0,
+  "markers_1000": 0.0,
+  "by_category": {},
+  "synonym_cliches": 0,
+  "absolutes": 0,
+  "particles_1000": 0.0,
+  "dashes_1000": 0.5,
+  "modal_share": 40,
+  "short_share": 0,
+  "long_share": 30,
+  "len_sd": 4.9,
   "uncertainty_words": 0
  },
  "ai_off_1": {
@@ -317,6 +605,102 @@
   "short_share": 5,
   "long_share": 16,
   "len_sd": 7.3,
+  "uncertainty_words": 0
+ },
+ "ai_qwen_conv_1": {
+  "chars": 1182,
+  "sentences": 18,
+  "markers": 0,
+  "markers_1000": 0.0,
+  "by_category": {},
+  "synonym_cliches": 0,
+  "absolutes": 0,
+  "particles_1000": 0.8,
+  "dashes_1000": 0.0,
+  "modal_share": 72,
+  "short_share": 6,
+  "long_share": 0,
+  "len_sd": 4.6,
+  "uncertainty_words": 0
+ },
+ "ai_qwen_conv_2": {
+  "chars": 1094,
+  "sentences": 18,
+  "markers": 0,
+  "markers_1000": 0.0,
+  "by_category": {},
+  "synonym_cliches": 0,
+  "absolutes": 0,
+  "particles_1000": 3.7,
+  "dashes_1000": 3.7,
+  "modal_share": 50,
+  "short_share": 33,
+  "long_share": 0,
+  "len_sd": 4.8,
+  "uncertainty_words": 0
+ },
+ "ai_qwen_pub_1": {
+  "chars": 1731,
+  "sentences": 19,
+  "markers": 0,
+  "markers_1000": 0.0,
+  "by_category": {},
+  "synonym_cliches": 1,
+  "absolutes": 0,
+  "particles_1000": 0.6,
+  "dashes_1000": 3.5,
+  "modal_share": 26,
+  "short_share": 5,
+  "long_share": 5,
+  "len_sd": 7.6,
+  "uncertainty_words": 0
+ },
+ "ai_qwen_pub_2": {
+  "chars": 1813,
+  "sentences": 18,
+  "markers": 0,
+  "markers_1000": 0.0,
+  "by_category": {},
+  "synonym_cliches": 0,
+  "absolutes": 1,
+  "particles_1000": 0.6,
+  "dashes_1000": 3.9,
+  "modal_share": 33,
+  "short_share": 11,
+  "long_share": 6,
+  "len_sd": 6.6,
+  "uncertainty_words": 0
+ },
+ "ai_qwen_sci_1": {
+  "chars": 1921,
+  "sentences": 11,
+  "markers": 0,
+  "markers_1000": 0.0,
+  "by_category": {},
+  "synonym_cliches": 0,
+  "absolutes": 0,
+  "particles_1000": 0.0,
+  "dashes_1000": 0.5,
+  "modal_share": 36,
+  "short_share": 0,
+  "long_share": 18,
+  "len_sd": 6.6,
+  "uncertainty_words": 0
+ },
+ "ai_qwen_sci_2": {
+  "chars": 1962,
+  "sentences": 10,
+  "markers": 0,
+  "markers_1000": 0.0,
+  "by_category": {},
+  "synonym_cliches": 0,
+  "absolutes": 0,
+  "particles_1000": 0.0,
+  "dashes_1000": 0.5,
+  "modal_share": 40,
+  "short_share": 0,
+  "long_share": 50,
+  "len_sd": 5.4,
   "uncertainty_words": 0
  },
  "ai_sci_1": {
@@ -837,6 +1221,129 @@
   "len_sd": 26.3,
   "uncertainty_words": 0
  },
+ "pub_09": {
+  "chars": 30000,
+  "sentences": 179,
+  "markers": 0,
+  "markers_1000": 0.0,
+  "by_category": {},
+  "synonym_cliches": 0,
+  "absolutes": 7,
+  "particles_1000": 0.5,
+  "dashes_1000": 2.0,
+  "modal_share": 36,
+  "short_share": 1,
+  "long_share": 24,
+  "len_sd": 19.2,
+  "uncertainty_words": 1
+ },
+ "pub_10": {
+  "chars": 30000,
+  "sentences": 130,
+  "markers": 1,
+  "markers_1000": 0.0,
+  "by_category": {
+   "«иметь» / «делать» вместо глагола": [
+    "делая акцент"
+   ]
+  },
+  "synonym_cliches": 2,
+  "absolutes": 12,
+  "particles_1000": 0.6,
+  "dashes_1000": 1.4,
+  "modal_share": 17,
+  "short_share": 5,
+  "long_share": 40,
+  "len_sd": 32.0,
+  "uncertainty_words": 0
+ },
+ "pub_11": {
+  "chars": 29909,
+  "sentences": 147,
+  "markers": 2,
+  "markers_1000": 0.1,
+  "by_category": {
+   "«иметь» / «делать» вместо глагола": [
+    "имеет значения"
+   ],
+   "Мета-анонс": [
+    "давайте разберем"
+   ]
+  },
+  "synonym_cliches": 1,
+  "absolutes": 7,
+  "particles_1000": 0.4,
+  "dashes_1000": 0.2,
+  "modal_share": 26,
+  "short_share": 5,
+  "long_share": 33,
+  "len_sd": 25.7,
+  "uncertainty_words": 0
+ },
+ "pub_12": {
+  "chars": 11370,
+  "sentences": 75,
+  "markers": 0,
+  "markers_1000": 0.0,
+  "by_category": {},
+  "synonym_cliches": 0,
+  "absolutes": 0,
+  "particles_1000": 0.3,
+  "dashes_1000": 0.4,
+  "modal_share": 41,
+  "short_share": 8,
+  "long_share": 21,
+  "len_sd": 29.4,
+  "uncertainty_words": 0
+ },
+ "pub_13": {
+  "chars": 30000,
+  "sentences": 204,
+  "markers": 0,
+  "markers_1000": 0.0,
+  "by_category": {},
+  "synonym_cliches": 1,
+  "absolutes": 10,
+  "particles_1000": 1.7,
+  "dashes_1000": 0.3,
+  "modal_share": 29,
+  "short_share": 6,
+  "long_share": 23,
+  "len_sd": 18.6,
+  "uncertainty_words": 1
+ },
+ "pub_14": {
+  "chars": 30000,
+  "sentences": 173,
+  "markers": 0,
+  "markers_1000": 0.0,
+  "by_category": {},
+  "synonym_cliches": 0,
+  "absolutes": 12,
+  "particles_1000": 0.5,
+  "dashes_1000": 1.1,
+  "modal_share": 25,
+  "short_share": 1,
+  "long_share": 30,
+  "len_sd": 21.2,
+  "uncertainty_words": 0
+ },
+ "pub_15": {
+  "chars": 15871,
+  "sentences": 86,
+  "markers": 0,
+  "markers_1000": 0.0,
+  "by_category": {},
+  "synonym_cliches": 0,
+  "absolutes": 5,
+  "particles_1000": 0.4,
+  "dashes_1000": 0.4,
+  "modal_share": 22,
+  "short_share": 2,
+  "long_share": 34,
+  "len_sd": 25.5,
+  "uncertainty_words": 0
+ },
  "sci_00": {
   "chars": 31574,
   "sentences": 188,
@@ -959,43 +1466,152 @@
   "uncertainty_words": 1
  },
  "sci_08": {
-  "chars": 19770,
-  "sentences": 100,
-  "markers": 1,
+  "chars": 8325,
+  "sentences": 47,
+  "markers": 2,
+  "markers_1000": 0.2,
+  "by_category": {
+   "Раздувание значимости": [
+    "неотъемлемой частью"
+   ],
+   "Сигналы важности": [
+    "важно понимать"
+   ]
+  },
+  "synonym_cliches": 0,
+  "absolutes": 3,
+  "particles_1000": 0.1,
+  "dashes_1000": 0.0,
+  "modal_share": 17,
+  "short_share": 2,
+  "long_share": 34,
+  "len_sd": 10.2,
+  "uncertainty_words": 0
+ },
+ "sci_09": {
+  "chars": 33132,
+  "sentences": 230,
+  "markers": 2,
   "markers_1000": 0.1,
+  "by_category": {
+   "Сигналы важности": [
+    "следует отметить"
+   ],
+   "«иметь» / «делать» вместо глагола": [
+    "имеет место"
+   ]
+  },
+  "synonym_cliches": 4,
+  "absolutes": 6,
+  "particles_1000": 0.3,
+  "dashes_1000": 0.0,
+  "modal_share": 27,
+  "short_share": 21,
+  "long_share": 18,
+  "len_sd": 14.0,
+  "uncertainty_words": 0
+ },
+ "sci_10": {
+  "chars": 24593,
+  "sentences": 137,
+  "markers": 1,
+  "markers_1000": 0.0,
   "by_category": {
    "Сигналы важности": [
     "следует отметить"
    ]
   },
   "synonym_cliches": 1,
-  "absolutes": 0,
-  "particles_1000": 0.1,
+  "absolutes": 2,
+  "particles_1000": 0.0,
   "dashes_1000": 0.0,
-  "modal_share": 20,
-  "short_share": 10,
-  "long_share": 35,
-  "len_sd": 39.2,
+  "modal_share": 23,
+  "short_share": 4,
+  "long_share": 36,
+  "len_sd": 14.5,
   "uncertainty_words": 0
  },
- "sci_10": {
-  "chars": 5585,
-  "sentences": 36,
-  "markers": 1,
-  "markers_1000": 0.2,
+ "sci_11": {
+  "chars": 27123,
+  "sentences": 129,
+  "markers": 4,
+  "markers_1000": 0.1,
   "by_category": {
    "Раздувание значимости": [
-    "играют ключевую роль"
+    "играть ключевую роль",
+    "неотъемлемую часть"
+   ],
+   "Оценочная вода": [
+    "на сегодняшний день"
+   ],
+   "Сигналы важности": [
+    "важно понимать"
    ]
   },
   "synonym_cliches": 0,
-  "absolutes": 0,
+  "absolutes": 4,
   "particles_1000": 0.0,
-  "dashes_1000": 0.5,
-  "modal_share": 50,
-  "short_share": 0,
-  "long_share": 8,
-  "len_sd": 10.7,
+  "dashes_1000": 0.0,
+  "modal_share": 27,
+  "short_share": 1,
+  "long_share": 37,
+  "len_sd": 11.7,
+  "uncertainty_words": 0
+ },
+ "sci_12": {
+  "chars": 16386,
+  "sentences": 104,
+  "markers": 3,
+  "markers_1000": 0.2,
+  "by_category": {
+   "Раздувание значимости": [
+    "неотъемлемой частью"
+   ],
+   "Оценочная вода": [
+    "на сегодняшний день",
+    "на сегодняшний день"
+   ]
+  },
+  "synonym_cliches": 1,
+  "absolutes": 1,
+  "particles_1000": 0.0,
+  "dashes_1000": 0.0,
+  "modal_share": 28,
+  "short_share": 8,
+  "long_share": 22,
+  "len_sd": 13.1,
+  "uncertainty_words": 0
+ },
+ "sci_13": {
+  "chars": 19731,
+  "sentences": 117,
+  "markers": 7,
+  "markers_1000": 0.4,
+  "by_category": {
+   "Раздувание значимости": [
+    "неотъемлемой \nчастью"
+   ],
+   "Оценочная вода": [
+    "в современном мире"
+   ],
+   "Сигналы важности": [
+    "следует отметить",
+    "следует отметить",
+    "необходимо подчеркнуть"
+   ],
+   "«иметь» / «делать» вместо глагола": [
+    "делает возможным",
+    "имеют \nместо"
+   ]
+  },
+  "synonym_cliches": 2,
+  "absolutes": 5,
+  "particles_1000": 0.2,
+  "dashes_1000": 0.0,
+  "modal_share": 26,
+  "short_share": 10,
+  "long_share": 27,
+  "len_sd": 13.7,
   "uncertainty_words": 0
  }
 }

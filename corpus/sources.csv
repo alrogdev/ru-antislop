@@ -1,59 +1,94 @@
-id,register,origin,url,note,chars,words
-ai_sci_1,научный,модель,,"Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)",2183,253
-ai_sci_2,научный,модель,,"Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)",2199,258
-ai_sci_3,научный,модель,,"Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)",2115,242
-ai_sci_4,научный,модель,,"Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)",2186,246
-ai_sci_5,научный,модель,,"Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)",2164,243
-sci_00,научный,человек,https://cyberleninka.ru/article/n/geoekologicheskaya-otsenka-sostoyaniya-tsentralizovannogo-hozyaystvenno-pitievogo-vodosnabzheniya-malyh-gorodov-voronezhskoy,,31574,2844
-sci_01,научный,человек,https://cyberleninka.ru/article/n/aktualnaya-ekologicheskaya-situatsiya-v-malyh-gorodah-yaroslavskoy-oblasti-na-primere-gorodov-danilova-i-poshehonya,,54873,5943
-sci_02,научный,человек,https://cyberleninka.ru/article/n/vodosnabzhenie-malyh-naselennyh-punktov-severnyh-rayonov-krasnoyarskogo-kraya,,28891,2018
-sci_03,научный,человек,https://cyberleninka.ru/article/n/ekologicheskoe-sostoyanie-malyh-gorodov-zapadnoy-sibiri-vo-vtoroe-polovine-xix-nachale-xx-vv,,28960,3592
-sci_04,научный,человек,https://cyberleninka.ru/article/n/k-voprosu-otsenki-kachestva-pitievoy-vody-sistem-tsentralizovannogo-vodosnabzheniya-v-sovremennyh-usloviyah,,28431,2353
-sci_06,научный,человек,https://cyberleninka.ru/article/n/tehnologiya-i-blochno-modulnaya-ustanovka-podgotovki-podzemnyh-vod-dlya-vodosnabzheniya-avtonomnyh-obektov-zhkh,,23035,2162
-sci_08,научный,человек,https://cyberleninka.ru/article/n/analiz-kachestva-pitievoy-vody-vodorazvodyaschey-seti-v-nekotoryh-munitsipalnyh-obrazovaniyah-ryazanskoy-oblasti,,19770,1762
-sci_10,научный,человек,https://cyberleninka.ru/article/n/vliyanie-mikroplastika-na-strukturu-i-aktivnost-pochvennyh-mikroorganizmov,,5585,488
-ai_pub_1,публицистический,модель,,"Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)",2173,303
-ai_pub_2,публицистический,модель,,"Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)",2184,303
-ai_pub_3,публицистический,модель,,"Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)",2191,288
-ai_pub_4,публицистический,модель,,"Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)",2184,318
-ai_pub_5,публицистический,модель,,"Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)",2179,303
-pub_00,публицистический,человек,https://www.rbc.ru/opinions/business/30/12/2022/63a84b699a7947fc7f1aaf62,,7120,904
-pub_01,публицистический,человек,https://www.rbc.ru/opinions/business/30/12/2022/63a847169a7947f9e89444a1,,5170,694
-pub_02,публицистический,человек,https://www.rbc.ru/opinions/technology_and_media/25/06/2025/685a5ccd9a79472cf10c5f97,,4215,522
-pub_03,публицистический,человек,https://www.rbc.ru/opinions/technology_and_media/24/11/2023/65604d489a79479c739f0372,,6023,771
-pub_04,публицистический,человек,https://habr.com/ru/hubs/infosecurity/articles/,,19442,2274
-pub_05,публицистический,человек,https://habr.com/ru/hubs/infosecurity/articles/page1/,,19476,2285
-pub_06,публицистический,человек,https://habr.com/ru/articles/1119168/,,17085,2076
-pub_07,публицистический,человек,https://habr.com/ru/flows/information_security/articles/rated0/page1/,,18932,2220
-pub_08,публицистический,человек,https://habr.com/ru/articles/,,21933,2628
-ai_off_1,официально-деловой,модель,,"Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)",1657,199
-ai_off_2,официально-деловой,модель,,"Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)",1753,218
-ai_off_3,официально-деловой,модель,,"Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)",1787,202
-ai_off_4,официально-деловой,модель,,"Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)",1728,201
-ai_off_5,официально-деловой,модель,,"Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)",1785,211
-off_00,официально-деловой,человек,http://publication.pravo.gov.ru/document/0001202612110023,,60366,6381
-off_01,официально-деловой,человек,http://publication.pravo.gov.ru/document/0001202612110033,,4969,570
-off_02,официально-деловой,человек,https://sudact.ru/regular/doc/pPwb06CphQN1/,,35668,4374
-off_03,официально-деловой,человек,https://sudact.ru/regular/doc/Zm7ks49OwPlY/,,9743,1246
-off_04,официально-деловой,человек,https://sudact.ru/regular/doc/2Rn1PvyNmhoa/,,28960,3559
-off_05,официально-деловой,человек,https://sudact.ru/arbitral/doc/nUtJZ1a9XWJK/,,38240,4416
-off_06,официально-деловой,человек,https://sudact.ru/regular/doc/wT2JfnXJue5r/,,19962,2545
-ai_conv_1,разговорный,модель,,"Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)",1004,158
-ai_conv_2,разговорный,модель,,"Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)",1190,174
-ai_conv_3,разговорный,модель,,"Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)",1145,170
-ai_conv_4,разговорный,модель,,"Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)",1236,196
-ai_conv_5,разговорный,модель,,"Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)",1198,186
-conv_00,разговорный,человек,https://t.me/s/addmeto,,19116,1641
-conv_01,разговорный,человек,https://t.me/s/seeallochnaya,,20372,2335
-conv_02,разговорный,человек,https://t.me/s/nplusone,,15591,1463
-conv_03,разговорный,человек,https://t.me/s/techsparks,,21633,2020
-ai_fic_1,художественный,модель,,"Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)",1245,191
-ai_fic_2,художественный,модель,,"Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)",1246,198
-ai_fic_3,художественный,модель,,"Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)",1188,188
-ai_fic_4,художественный,модель,,"Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)",1220,190
-ai_fic_5,художественный,модель,,"Сгенерировано агентом в чистой сессии, без инструкций о стиле (см. corpus/prompts.md)",1309,210
-fic_00,художественный,человек,https://rvb.ru/tolstoy/01text/vol_4/0030_1-01.htm,,12892,1604
-fic_01,художественный,человек,https://rvb.ru/tolstoy/01text/vol_4/0030_1-03.htm,,11691,1593
-fic_02,художественный,человек,https://rvb.ru/tolstoy/01text/vol_4/0030_1-05.htm,,7762,1109
-fic_03,художественный,человек,https://ilibrary.ru/text/1565/p.1/index.html,,8619,1361
-fic_04,художественный,человек,https://ilibrary.ru/text/40/p.1/index.html,,9407,1490
+id,register,origin,model,url,note,chars,words
+ai_ds_sci_1,научный,модель,deepseek/deepseek-v4-pro,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),2323,259
+ai_ds_sci_2,научный,модель,deepseek/deepseek-v4-pro,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),2280,264
+ai_gem_sci_1,научный,модель,google/gemini-3.8-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1946,189
+ai_gem_sci_2,научный,модель,google/gemini-3.8-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1896,185
+ai_glm_sci_1,научный,модель,z-ai/glm-5.3-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1979,222
+ai_glm_sci_2,научный,модель,z-ai/glm-5.3-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),2001,223
+ai_qwen_sci_1,научный,модель,qwen/qwen3.8-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1921,206
+ai_qwen_sci_2,научный,модель,qwen/qwen3.8-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1962,218
+ai_sci_1,научный,модель,deepseek/deepseek-v4.1-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),2183,253
+ai_sci_2,научный,модель,deepseek/deepseek-v4.1-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),2199,258
+ai_sci_3,научный,модель,deepseek/deepseek-v4.1-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),2115,242
+ai_sci_4,научный,модель,deepseek/deepseek-v4.1-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),2186,246
+ai_sci_5,научный,модель,deepseek/deepseek-v4.1-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),2164,243
+sci_00,научный,человек,человек,https://cyberleninka.ru/article/n/geoekologicheskaya-otsenka-sostoyaniya-tsentralizovannogo-hozyaystvenno-pitievogo-vodosnabzheniya-malyh-gorodov-voronezhskoy,,31574,2844
+sci_01,научный,человек,человек,https://cyberleninka.ru/article/n/aktualnaya-ekologicheskaya-situatsiya-v-malyh-gorodah-yaroslavskoy-oblasti-na-primere-gorodov-danilova-i-poshehonya,,54873,5943
+sci_02,научный,человек,человек,https://cyberleninka.ru/article/n/vodosnabzhenie-malyh-naselennyh-punktov-severnyh-rayonov-krasnoyarskogo-kraya,,28891,2018
+sci_03,научный,человек,человек,https://cyberleninka.ru/article/n/ekologicheskoe-sostoyanie-malyh-gorodov-zapadnoy-sibiri-vo-vtoroe-polovine-xix-nachale-xx-vv,,28960,3592
+sci_04,научный,человек,человек,https://cyberleninka.ru/article/n/k-voprosu-otsenki-kachestva-pitievoy-vody-sistem-tsentralizovannogo-vodosnabzheniya-v-sovremennyh-usloviyah,,28431,2353
+sci_06,научный,человек,человек,https://cyberleninka.ru/article/n/tehnologiya-i-blochno-modulnaya-ustanovka-podgotovki-podzemnyh-vod-dlya-vodosnabzheniya-avtonomnyh-obektov-zhkh,,23035,2162
+sci_08,научный,человек,человек,https://cyberleninka.ru/article/n/tsifrovizatsiya-obrazovaniya-osnovnye-ponyatiya-printsipy-tendentsii,,8325,904
+sci_09,научный,человек,человек,https://cyberleninka.ru/article/n/tsifrovizatsiya-obrazovaniya-problemy-i-perspektivy,,33132,3049
+sci_10,научный,человек,человек,https://cyberleninka.ru/article/n/o-tsifrovizatsii-v-obrazovatelnom-protsesse,,24593,2662
+sci_11,научный,человек,человек,https://cyberleninka.ru/article/n/tsifrovizatsiya-obrazovatelnogo-protsessa-novye-podhody-i-modeli-vnedreniya-tehnologiy-v-rabotu-pedagogov,,27123,2694
+sci_12,научный,человек,человек,https://cyberleninka.ru/article/n/tsifrovizatsiya-obrazovaniya-aktualnye-aspekty,,16386,1452
+sci_13,научный,человек,человек,https://cyberleninka.ru/article/n/prakticheskie-aspekty-tsifrovizatsii-obrazovaniya,,19731,2067
+ai_ds_pub_1,публицистический,модель,deepseek/deepseek-v4-pro,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1642,248
+ai_ds_pub_2,публицистический,модель,deepseek/deepseek-v4-pro,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1630,234
+ai_gem_pub_1,публицистический,модель,google/gemini-3.8-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1742,241
+ai_gem_pub_2,публицистический,модель,google/gemini-3.8-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1643,210
+ai_glm_pub_1,публицистический,модель,z-ai/glm-5.3-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1872,265
+ai_glm_pub_2,публицистический,модель,z-ai/glm-5.3-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1852,245
+ai_pub_1,публицистический,модель,deepseek/deepseek-v4.1-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),2173,303
+ai_pub_2,публицистический,модель,deepseek/deepseek-v4.1-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),2184,303
+ai_pub_3,публицистический,модель,deepseek/deepseek-v4.1-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),2191,288
+ai_pub_4,публицистический,модель,deepseek/deepseek-v4.1-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),2184,318
+ai_pub_5,публицистический,модель,deepseek/deepseek-v4.1-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),2179,303
+ai_qwen_pub_1,публицистический,модель,qwen/qwen3.8-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1731,243
+ai_qwen_pub_2,публицистический,модель,qwen/qwen3.8-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1813,241
+pub_00,публицистический,человек,человек,https://www.rbc.ru/opinions/business/30/12/2022/63a84b699a7947fc7f1aaf62,,7120,904
+pub_01,публицистический,человек,человек,https://www.rbc.ru/opinions/business/30/12/2022/63a847169a7947f9e89444a1,,5170,694
+pub_02,публицистический,человек,человек,https://www.rbc.ru/opinions/technology_and_media/25/06/2025/685a5ccd9a79472cf10c5f97,,4215,522
+pub_03,публицистический,человек,человек,https://www.rbc.ru/opinions/technology_and_media/24/11/2023/65604d489a79479c739f0372,,6023,771
+pub_04,публицистический,человек,человек,https://habr.com/ru/hubs/infosecurity/articles/,,19442,2274
+pub_05,публицистический,человек,человек,https://habr.com/ru/hubs/infosecurity/articles/page1/,,19476,2285
+pub_06,публицистический,человек,человек,https://habr.com/ru/articles/1119168/,,17085,2076
+pub_07,публицистический,человек,человек,https://habr.com/ru/flows/information_security/articles/rated0/page1/,,18932,2220
+pub_08,публицистический,человек,человек,https://habr.com/ru/articles/,,21933,2628
+pub_09,публицистический,человек,человек,https://habr.com/ru/articles/1008926/,,30000,3600
+pub_10,публицистический,человек,человек,https://habr.com/ru/articles/905148/,,30000,3355
+pub_11,публицистический,человек,человек,https://habr.com/ru/articles/955218/,,29909,3457
+pub_12,публицистический,человек,человек,https://habr.com/ru/articles/1116972/,,11370,1350
+pub_13,публицистический,человек,человек,https://habr.com/ru/articles/353698/,,30000,3992
+pub_14,публицистический,человек,человек,https://habr.com/ru/articles/1067886/,,30000,3500
+pub_15,публицистический,человек,человек,https://habr.com/ru/articles/985914/,,15871,1889
+ai_off_1,официально-деловой,модель,deepseek/deepseek-v4.1-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1657,199
+ai_off_2,официально-деловой,модель,deepseek/deepseek-v4.1-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1753,218
+ai_off_3,официально-деловой,модель,deepseek/deepseek-v4.1-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1787,202
+ai_off_4,официально-деловой,модель,deepseek/deepseek-v4.1-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1728,201
+ai_off_5,официально-деловой,модель,deepseek/deepseek-v4.1-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1785,211
+off_00,официально-деловой,человек,человек,http://publication.pravo.gov.ru/document/0001202612110023,,60366,6381
+off_01,официально-деловой,человек,человек,http://publication.pravo.gov.ru/document/0001202612110033,,4969,570
+off_02,официально-деловой,человек,человек,https://sudact.ru/regular/doc/pPwb06CphQN1/,,35668,4374
+off_03,официально-деловой,человек,человек,https://sudact.ru/regular/doc/Zm7ks49OwPlY/,,9743,1246
+off_04,официально-деловой,человек,человек,https://sudact.ru/regular/doc/2Rn1PvyNmhoa/,,28960,3559
+off_05,официально-деловой,человек,человек,https://sudact.ru/arbitral/doc/nUtJZ1a9XWJK/,,38240,4416
+off_06,официально-деловой,человек,человек,https://sudact.ru/regular/doc/wT2JfnXJue5r/,,19962,2545
+ai_conv_1,разговорный,модель,deepseek/deepseek-v4.1-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1004,158
+ai_conv_2,разговорный,модель,deepseek/deepseek-v4.1-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1190,174
+ai_conv_3,разговорный,модель,deepseek/deepseek-v4.1-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1145,170
+ai_conv_4,разговорный,модель,deepseek/deepseek-v4.1-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1236,196
+ai_conv_5,разговорный,модель,deepseek/deepseek-v4.1-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1198,186
+ai_ds_conv_1,разговорный,модель,deepseek/deepseek-v4-pro,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1099,174
+ai_ds_conv_2,разговорный,модель,deepseek/deepseek-v4-pro,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1141,182
+ai_gem_conv_1,разговорный,модель,google/gemini-3.8-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1249,184
+ai_gem_conv_2,разговорный,модель,google/gemini-3.8-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1194,176
+ai_glm_conv_1,разговорный,модель,z-ai/glm-5.3-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1345,203
+ai_glm_conv_2,разговорный,модель,z-ai/glm-5.3-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1384,204
+ai_qwen_conv_1,разговорный,модель,qwen/qwen3.8-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1182,186
+ai_qwen_conv_2,разговорный,модель,qwen/qwen3.8-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1094,157
+conv_00,разговорный,человек,человек,https://t.me/s/addmeto,,19116,1641
+conv_01,разговорный,человек,человек,https://t.me/s/seeallochnaya,,20372,2335
+conv_02,разговорный,человек,человек,https://t.me/s/nplusone,,15591,1463
+conv_03,разговорный,человек,человек,https://t.me/s/techsparks,,21633,2020
+ai_fic_1,художественный,модель,deepseek/deepseek-v4.1-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1245,191
+ai_fic_2,художественный,модель,deepseek/deepseek-v4.1-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1246,198
+ai_fic_3,художественный,модель,deepseek/deepseek-v4.1-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1188,188
+ai_fic_4,художественный,модель,deepseek/deepseek-v4.1-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1220,190
+ai_fic_5,художественный,модель,deepseek/deepseek-v4.1-flash,,Сгенерировано агентом в чистой сессии (см. corpus/prompts.md),1309,210
+fic_00,художественный,человек,человек,https://rvb.ru/tolstoy/01text/vol_4/0030_1-01.htm,,12892,1604
+fic_01,художественный,человек,человек,https://rvb.ru/tolstoy/01text/vol_4/0030_1-03.htm,,11691,1593
+fic_02,художественный,человек,человек,https://rvb.ru/tolstoy/01text/vol_4/0030_1-05.htm,,7762,1109
+fic_03,художественный,человек,человек,https://ilibrary.ru/text/1565/p.1/index.html,,8619,1361
+fic_04,художественный,человек,человек,https://ilibrary.ru/text/40/p.1/index.html,,9407,1490
